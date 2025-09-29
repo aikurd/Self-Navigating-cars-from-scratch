@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0f0f13;
+  color: #e8e8f0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.header, .footer {
+  text-align: center;
+  padding: 0.75rem 1rem;
+}
+
+.header h1 {
+  margin: 0.25rem 0 0.25rem;
+  font-size: 1.25rem;
+}
+
+.header p {
+  margin: 0;
+  color: #b8b8c8;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.controls {
+  position: fixed;
+  top: 64px;
+  left: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 8px 12px;
+  align-items: center;
+  z-index: 10;
+  background: rgba(15,15,19,0.6);
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #2b3040;
+}
+.control-group label {
+  font-size: 12px;
+  color: #cfd2e0;
+}
+.control-group input[type="range"] {
+  width: 180px;
+}
+.control-group.buttons {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+.controls button {
+  background: #2b3040;
+  color: #e8e8f0;
+  border: 1px solid #3a4158;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.controls button:hover {
+  background: #343b52;
+}
+
+#canvas {
+  background: #1b1f2a; /* road/sky background */
+  border: 1px solid #2b3040;
+  width: min(95vw, 480px); /* CSS pixels */
+  height: 85vh;           /* CSS pixels */
+  display: block;
+}
+
+.footer small {
+  color: #9aa0b8;
+}
