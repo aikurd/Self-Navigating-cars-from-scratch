@@ -43,34 +43,7 @@ An interactive browser-based simulation of self-driving cars powered by neural n
 - **Save/Load**: Manually save and restore the best neural networks
 - **Regenerate**: Create new generations from saved brains or start fresh
 
-## 🚀 Getting Started
 
-### Run Locally
-1. Clone or download this repository
-2. Open `index.html` in a modern web browser (Chrome, Firefox, Safari, Edge)
-3. Watch the cars learn to drive!
-
-No installation, build process, or server required—it's pure client-side JavaScript.
-
-### Deploy to GitHub Pages
-
-#### Option A: Upload Files
-1. Create a new repository on GitHub (empty, no initial files)
-2. Upload all files from this project to the repository
-3. Go to Settings → Pages → Source: "Deploy from a branch"
-4. Select Branch: `main`, Folder: `/ (root)`
-5. Your site will be available at `https://yourusername.github.io/your-repo-name/`
-
-#### Option B: Command Line
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/yourusername/your-repo-name.git
-git push -u origin main
-```
-Then enable GitHub Pages in repository Settings.
 
 ## 🔬 The Science Behind It
 
@@ -148,5 +121,6 @@ This is an educational project built from scratch to demonstrate AI concepts. Fe
 This project is open source and available under the MIT License. Use it for learning, teaching, or building your own AI experiments!
 
 ---
+
 
 **Built with ❤️ and pure JavaScript—no libraries, just learning!**
